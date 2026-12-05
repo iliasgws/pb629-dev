@@ -1,17 +1,17 @@
 # Graph Report - pb629-dev  (2026-12-05)
 
 ## Corpus Check
-- 33 files · ~21,264 words
+- 33 files · ~21,410 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 7 file(s) not represented in the graph (top: (none) 4, .desktop 3)
 
 ## Summary
-- 325 nodes · 678 edges · 12 communities
+- 325 nodes · 681 edges · 12 communities
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.83)
 - Token cost: 10,908 input · 28,978 output
 
 ## Graph Freshness
-- Built from commit: `6e3ae71f`
+- Built from commit: `88345771`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -33,7 +33,7 @@
 1. `Agent guide: pb629-dev` - 28 edges
 2. `App development guide` - 17 edges
 3. `PocketBook Verse (PB629) development kit` - 17 edges
-4. `copy_text()` - 14 edges
+4. `copy_text()` - 15 edges
 5. `Troubleshooting (docs)` - 13 edges
 6. `CardWindow` - 12 edges
 7. `draw_all()` - 12 edges
