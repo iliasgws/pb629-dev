@@ -180,15 +180,15 @@
     "semantic_hash": ""
   },
   "t3reader/main.c": {
-    "mtime": 1796484290.468902,
-    "seen": 1796484372.346149,
-    "ast_hash": "6f2dd520838d711bff24185c27810b2a",
+    "mtime": 1796485981.0433521,
+    "seen": 1796486768.318486,
+    "ast_hash": "e710e8765de6c5fec2045cdf9156686d",
     "semantic_hash": ""
   },
   "t3reader/README.md": {
-    "mtime": 1796484189.3319151,
-    "seen": 1796484196.440981,
-    "ast_hash": "e3855c93492a39b31d203fbdac2db811",
+    "mtime": 1796486185.20295,
+    "seen": 1796486768.3184955,
+    "ast_hash": "b7aab64cc0241212786b18c8cd310ea2",
     "semantic_hash": ""
   },
   "t3reader/icon_png.h": {
@@ -204,9 +204,9 @@
     "semantic_hash": ""
   },
   "t3reader/icons_png.h": {
-    "mtime": 1796482855.839464,
-    "seen": 1796483198.446694,
-    "ast_hash": "5d4c172757ef2e855e7afa5fbb677bd4",
+    "mtime": 1796485911.6957676,
+    "seen": 1796486768.3184838,
+    "ast_hash": "d94bb22212e41d55f1027c2bfe5a73a7",
     "semantic_hash": ""
   },
   "t3reader/icons/alarm-clock.png": {
@@ -339,6 +339,30 @@
     "mtime": 1796482805.1087275,
     "seen": 1796483198.446726,
     "ast_hash": "69a8e57bc3901137885329f6bde943d7",
+    "semantic_hash": ""
+  },
+  "t3reader/icons/arrow-left.png": {
+    "mtime": 1796485911.398504,
+    "seen": 1796486768.3185003,
+    "ast_hash": "3f7f12fd91be017df71a8b4279623bf5",
+    "semantic_hash": ""
+  },
+  "t3reader/icons/arrow-left.svg": {
+    "mtime": 1796485911.3822122,
+    "seen": 1796486768.3185015,
+    "ast_hash": "2c44e865edd0f5a0bca84f3d1f4f3f34",
+    "semantic_hash": ""
+  },
+  "t3reader/icons/refresh-cw.png": {
+    "mtime": 1796485911.6865036,
+    "seen": 1796486768.3185136,
+    "ast_hash": "482d20b0b3b1c6bebf8ea3709770aa4a",
+    "semantic_hash": ""
+  },
+  "t3reader/icons/refresh-cw.svg": {
+    "mtime": 1796485911.676858,
+    "seen": 1796486768.3185146,
+    "ast_hash": "6bc7a29e708e5c65c30be89266c138d2",
     "semantic_hash": ""
   }
 }
