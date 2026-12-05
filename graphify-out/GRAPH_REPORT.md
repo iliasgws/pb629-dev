@@ -1,23 +1,23 @@
 # Graph Report - pb629-dev  (2026-12-05)
 
 ## Corpus Check
-- 34 files · ~26,339 words
+- 34 files · ~27,381 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 9 file(s) not represented in the graph (top: (none) 4, .desktop 3, .bmp 2)
 
 ## Summary
-- 357 nodes · 771 edges · 13 communities (12 shown, 1 thin omitted)
+- 362 nodes · 790 edges · 12 communities
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.83)
 - Token cost: 10,908 input · 28,978 output
 
 ## Graph Freshness
-- Built from commit: `2c5915cd`
+- Built from commit: `964b8f08`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - PB629 App Development Docs
-- jsmnerr
+- src/jsmn.h
 - SD Card Web Manager
 - src/main.c
 - E-Ink Network UI
@@ -28,15 +28,14 @@
 - SD Card Image Script
 - SD Card Menu Script
 - t3reader
-- template/main.c
 
 ## God Nodes (most connected - your core abstractions)
 1. `Agent guide: pb629-dev` - 28 edges
-2. `copy_text()` - 20 edges
+2. `copy_text()` - 22 edges
 3. `App development guide` - 17 edges
 4. `PocketBook Verse (PB629) development kit` - 17 edges
-5. `Troubleshooting (docs)` - 13 edges
-6. `handle_touch()` - 12 edges
+5. `handle_touch()` - 13 edges
+6. `Troubleshooting (docs)` - 13 edges
 7. `CardWindow` - 12 edges
 8. `draw_all()` - 12 edges
 9. `jsmntok_t` - 12 edges
@@ -47,12 +46,12 @@
   AGENTS.md → docs/app-development.md
 - `ARM soft-float ABI (-mfloat-abi=softfp)` --conceptually_related_to--> `Makefile`  [EXTRACTED]
   docs/app-development.md → AGENTS.md
-- `App development guide` --references--> `Makefile`  [EXTRACTED]
-  docs/app-development.md → AGENTS.md
-- `App development guide` --references--> `template/ starter project`  [EXTRACTED]
-  docs/app-development.md → AGENTS.md
-- `Agent guide: pb629-dev` --references--> `PocketBook Verse (PB629) device`  [EXTRACTED]
-  AGENTS.md → docs/app-development.md
+- `network_worker()` --calls--> `jsmn_init()`  [INFERRED]
+  src/main.c → src/jsmn.h
+- `settings_load()` --calls--> `jsmn_init()`  [INFERRED]
+  src/main.c → src/jsmn.h
+- `network_worker()` --calls--> `jsmn_parse()`  [INFERRED]
+  src/main.c → src/jsmn.h
 
 ## Import Cycles
 - None detected.
@@ -65,15 +64,15 @@
 - **App install and launch flow inside the guest** — docs_getting_started__ref__scripts_install, scripts_launch, apps_pb629_test_app, scripts_serial, scripts_logs [INFERRED 0.80]
 - **Daily emulator control and observation workflow** — scripts_emu_start, scripts_emu_stop, docs_emulator__ref__scripts_pb629_viewer, scripts_serial, scripts_logs, scripts_emu_web_start [INFERRED 0.85]
 
-## Communities (13 total, 1 thin omitted)
+## Communities (12 total, 0 thin omitted)
 
 ### Community 0 - "PB629 App Development Docs"
-Cohesion: 0.05
-Nodes (56): Agent guide: pb629-dev, src/main.c test app, main(), Allwinner B288 SoC, apps/pb629-test.app, ARM soft-float ABI (-mfloat-abi=softfp), App development guide, Emulator (docs) (+48 more)
+Cohesion: 0.06
+Nodes (53): Agent guide: pb629-dev, src/main.c test app, Allwinner B288 SoC, apps/pb629-test.app, ARM soft-float ABI (-mfloat-abi=softfp), App development guide, Emulator (docs), emu-web.py (web screen server) (+45 more)
 
-### Community 1 - "jsmnerr"
-Cohesion: 0.50
-Nodes (4): jsmnerr, JSMN_ERROR_INVAL, JSMN_ERROR_NOMEM, JSMN_ERROR_PART
+### Community 1 - "src/jsmn.h"
+Cohesion: 0.17
+Nodes (21): jsmn_alloc_token(), jsmn_fill_token(), jsmn_init(), jsmn_parse(), jsmn_parse_primitive(), jsmn_parse_string(), jsmn_parser, pos (+13 more)
 
 ### Community 2 - "SD Card Web Manager"
 Cohesion: 0.10
@@ -81,11 +80,11 @@ Nodes (10): Handler, key(), run(), screen_png(), tap(), card_names(), emulator_r
 
 ### Community 3 - "src/main.c"
 Cohesion: 0.10
-Nodes (51): jsmn_alloc_token(), jsmn_fill_token(), jsmn_init(), jsmn_parse(), jsmn_parse_primitive(), jsmn_parse_string(), jsmn_parser, pos (+43 more)
+Nodes (35): src/jsmn.h JSON parser, best_ip(), copy_text(), draw_actions(), draw_all(), draw_book_icon(), draw_graphics_area(), draw_header() (+27 more)
 
 ### Community 4 - "E-Ink Network UI"
-Cohesion: 0.13
-Nodes (11): draw_all(), draw_network_area(), full_refresh(), main_handler(), network_worker(), partial_refresh_input(), settings_load(), settings_save() (+3 more)
+Cohesion: 0.09
+Nodes (15): draw_all(), draw_network_area(), full_refresh(), main(), main_handler(), network_worker(), partial_refresh_input(), settings_load() (+7 more)
 
 ### Community 5 - "PB629 Viewer Window"
 Cohesion: 0.14
@@ -96,8 +95,8 @@ Cohesion: 0.20
 Nodes (3): main(), Guest, main()
 
 ### Community 7 - "t3reader/main.c"
-Cohesion: 0.07
-Nodes (62): check_session(), config_defaults(), config_load(), config_save(), connect_now(), copy_text(), decode_percent(), device_poll() (+54 more)
+Cohesion: 0.08
+Nodes (67): check_session(), config_defaults(), config_load(), config_save(), connect_now(), copy_text(), decode_percent(), device_poll() (+59 more)
 
 ### Community 8 - "t3reader/jsmn.h"
 Cohesion: 0.16
@@ -116,24 +115,23 @@ Cohesion: 0.17
 Nodes (11): App library icon, Build, Emulator note, Install in the emulator, Main screen, Pair, Settings, t3reader (+3 more)
 
 ## Knowledge Gaps
-- **29 isolated node(s):** `XDG_RUNTIME_DIR`, `pos`, `toknext`, `toksuper`, `JSMN_ERROR_INVAL` (+24 more)
+- **29 isolated node(s):** `XDG_RUNTIME_DIR`, `JSMN_ERROR_INVAL`, `JSMN_ERROR_NOMEM`, `JSMN_ERROR_PART`, `pos` (+24 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 79 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Agent guide: pb629-dev` connect `PB629 App Development Docs` to `SD Card Web Manager`, `PB629 Viewer Window`, `Guest Shell Command Runner`, `SD Card Image Script`, `SD Card Menu Script`?**
-  _High betweenness centrality (0.412) - this node is a cross-community bridge._
-- **What connects `XDG_RUNTIME_DIR`, `pos`, `toknext` to the rest of the system?**
+  _High betweenness centrality (0.407) - this node is a cross-community bridge._
+- **What connects `XDG_RUNTIME_DIR`, `JSMN_ERROR_INVAL`, `JSMN_ERROR_NOMEM` to the rest of the system?**
   _29 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PB629 App Development Docs` be split into smaller, more focused modules?**
-  _Cohesion score 0.05480769230769231 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05817028027498678 - nodes in this community are weakly interconnected._
 - **Why does `App development guide` connect `PB629 App Development Docs` to `src/main.c`, `E-Ink Network UI`?**
-  _High betweenness centrality (0.195) - this node is a cross-community bridge._
+  _High betweenness centrality (0.193) - this node is a cross-community bridge._
 - **Should `SD Card Web Manager` be split into smaller, more focused modules?**
   _Cohesion score 0.10084033613445378 - nodes in this community are weakly interconnected._
-- **Why does `InkView native API` connect `PB629 App Development Docs` to `src/main.c`, `template/main.c`, `t3reader/main.c`?**
-  _High betweenness centrality (0.136) - this node is a cross-community bridge._
+- **Why does `InkView native API` connect `E-Ink Network UI` to `PB629 App Development Docs`, `src/main.c`, `t3reader/main.c`?**
+  _High betweenness centrality (0.138) - this node is a cross-community bridge._
 - **Should `src/main.c` be split into smaller, more focused modules?**
-  _Cohesion score 0.09740259740259741 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09693877551020408 - nodes in this community are weakly interconnected._
