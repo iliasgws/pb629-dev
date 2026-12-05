@@ -120,10 +120,10 @@
     "semantic_hash": "a811e3094a0d2e6829edf49f3e10d20d"
   },
   "AGENTS.md": {
-    "mtime": 1796469497.6544206,
-    "seen": 1796470344.6418943,
-    "ast_hash": "3fd9fec37cde66780ac5f68150c40424",
-    "semantic_hash": "3fd9fec37cde66780ac5f68150c40424"
+    "mtime": 1796470394.3669133,
+    "seen": 1796472323.3545516,
+    "ast_hash": "d3e0ece9e4154c340301787e954279bb",
+    "semantic_hash": ""
   },
   "README.md": {
     "mtime": 1796469514.0804067,
@@ -172,5 +172,23 @@
     "seen": 1796470344.641902,
     "ast_hash": "90d9e70c022d84bd4d7db1895f7d7f52",
     "semantic_hash": "90d9e70c022d84bd4d7db1895f7d7f52"
+  },
+  "t3reader/jsmn.h": {
+    "mtime": 1796471557.347814,
+    "seen": 1796472323.3545482,
+    "ast_hash": "b350927f3b5cf981eb2042c902cc93d7",
+    "semantic_hash": ""
+  },
+  "t3reader/main.c": {
+    "mtime": 1796472319.348971,
+    "seen": 1796472323.3545494,
+    "ast_hash": "11c88c9b51b6f70fc64d4996a258c21e",
+    "semantic_hash": ""
+  },
+  "t3reader/README.md": {
+    "mtime": 1796472319.3479707,
+    "seen": 1796472323.354558,
+    "ast_hash": "c40230ab61225974e66c0d5f86eaba5b",
+    "semantic_hash": ""
   }
 }
