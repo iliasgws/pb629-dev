@@ -1,17 +1,17 @@
 # Graph Report - pb629-dev  (2026-12-05)
 
 ## Corpus Check
-- 34 files · ~27,381 words
+- 34 files · ~27,437 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 9 file(s) not represented in the graph (top: (none) 4, .desktop 3, .bmp 2)
 
 ## Summary
-- 362 nodes · 790 edges · 12 communities
+- 363 nodes · 794 edges · 12 communities
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.83)
 - Token cost: 10,908 input · 28,978 output
 
 ## Graph Freshness
-- Built from commit: `964b8f08`
+- Built from commit: `1e28d20b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -39,7 +39,7 @@
 7. `CardWindow` - 12 edges
 8. `draw_all()` - 12 edges
 9. `jsmntok_t` - 12 edges
-10. `connect_now()` - 11 edges
+10. `fetch_threads()` - 11 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `main()` --references--> `InkView native API`  [INFERRED]
@@ -96,7 +96,7 @@ Nodes (3): main(), Guest, main()
 
 ### Community 7 - "t3reader/main.c"
 Cohesion: 0.08
-Nodes (67): check_session(), config_defaults(), config_load(), config_save(), connect_now(), copy_text(), decode_percent(), device_poll() (+59 more)
+Nodes (68): check_session(), config_defaults(), config_load(), config_save(), connect_now(), copy_text(), decode_percent(), device_poll() (+60 more)
 
 ### Community 8 - "t3reader/jsmn.h"
 Cohesion: 0.16
@@ -115,20 +115,20 @@ Cohesion: 0.17
 Nodes (11): App library icon, Build, Emulator note, Install in the emulator, Main screen, Pair, Settings, t3reader (+3 more)
 
 ## Knowledge Gaps
-- **29 isolated node(s):** `XDG_RUNTIME_DIR`, `JSMN_ERROR_INVAL`, `JSMN_ERROR_NOMEM`, `JSMN_ERROR_PART`, `pos` (+24 more)
+- **29 isolated node(s):** `XDG_RUNTIME_DIR`, `pos`, `toknext`, `toksuper`, `JSMN_ERROR_INVAL` (+24 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 79 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Agent guide: pb629-dev` connect `PB629 App Development Docs` to `SD Card Web Manager`, `PB629 Viewer Window`, `Guest Shell Command Runner`, `SD Card Image Script`, `SD Card Menu Script`?**
-  _High betweenness centrality (0.407) - this node is a cross-community bridge._
-- **What connects `XDG_RUNTIME_DIR`, `JSMN_ERROR_INVAL`, `JSMN_ERROR_NOMEM` to the rest of the system?**
+  _High betweenness centrality (0.406) - this node is a cross-community bridge._
+- **What connects `XDG_RUNTIME_DIR`, `pos`, `toknext` to the rest of the system?**
   _29 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PB629 App Development Docs` be split into smaller, more focused modules?**
   _Cohesion score 0.05817028027498678 - nodes in this community are weakly interconnected._
 - **Why does `App development guide` connect `PB629 App Development Docs` to `src/main.c`, `E-Ink Network UI`?**
-  _High betweenness centrality (0.193) - this node is a cross-community bridge._
+  _High betweenness centrality (0.192) - this node is a cross-community bridge._
 - **Should `SD Card Web Manager` be split into smaller, more focused modules?**
   _Cohesion score 0.10084033613445378 - nodes in this community are weakly interconnected._
 - **Why does `InkView native API` connect `E-Ink Network UI` to `PB629 App Development Docs`, `src/main.c`, `t3reader/main.c`?**
