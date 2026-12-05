@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=PocketBook SD Card
+GenericName=PB629 microSD card manager
+Comment=Add, save or delete files on the emulated microSD card
+Exec=/usr/bin/python3 /home/ili/pocketbook-dev/pb629-dev/scripts/sdcard-gui.py
+TryExec=/home/ili/pocketbook-dev/pb629-dev/scripts/sdcard-gui.py
+Icon=/home/ili/.local/share/icons/hicolor/scalable/apps/pb629-sdcard.svg
+Terminal=false
+NoDisplay=false
+Categories=Development;
+Keywords=PocketBook;PB629;SD;microSD;card;emulator;
+StartupNotify=false
+StartupWMClass=sdcard-gui.py

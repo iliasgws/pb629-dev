@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=PocketBook Web Screen
+GenericName=Phone view of the PB629 screen
+Comment=Show the live reader screen in a phone browser with pinch zoom and touch
+Exec=xdg-terminal-exec /home/ili/pocketbook-dev/pb629-dev/scripts/emu-web-start.sh
+TryExec=/home/ili/pocketbook-dev/pb629-dev/scripts/emu-web-start.sh
+Icon=/home/ili/.local/share/icons/hicolor/scalable/apps/pb629-emulator.svg
+Terminal=false
+NoDisplay=false
+Categories=Development;
+Keywords=PocketBook;PB629;web;phone;screen;remote;
+StartupNotify=false

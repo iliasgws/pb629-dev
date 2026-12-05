@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=PocketBook Verse Emulator
+GenericName=E-reader emulator
+Comment=Run stock PocketBook Verse (PB629) firmware with a reader window
+Exec=/home/ili/pocketbook-dev/pb629-dev/scripts/emu-start.sh
+TryExec=/home/ili/pocketbook-dev/pb629-dev/scripts/emu-start.sh
+Icon=/home/ili/.local/share/icons/hicolor/scalable/apps/pb629-emulator.svg
+Terminal=false
+NoDisplay=false
+Categories=Development;
+Keywords=PocketBook;PB629;Verse;e-reader;ebook;emulator;QEMU;
+StartupNotify=false
+StartupWMClass=pb629-viewer.py
