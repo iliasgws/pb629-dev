@@ -180,15 +180,27 @@
     "semantic_hash": ""
   },
   "t3reader/main.c": {
-    "mtime": 1796472675.2725003,
-    "seen": 1796472975.5629818,
-    "ast_hash": "d8cd8611711668b59de27254635c4e7a",
+    "mtime": 1796473441.6996882,
+    "seen": 1796473548.187374,
+    "ast_hash": "742bc7372b871dd63c7c5f136fce1a11",
     "semantic_hash": ""
   },
   "t3reader/README.md": {
     "mtime": 1796472972.3448713,
     "seen": 1796472975.5629897,
     "ast_hash": "cc1d3c555f65ab4935f4318a107458eb",
+    "semantic_hash": ""
+  },
+  "t3reader/icon_png.h": {
+    "mtime": 1796473421.6817756,
+    "seen": 1796473548.1873717,
+    "ast_hash": "8e8cf0136104d612b2507e9ad803f3eb",
+    "semantic_hash": ""
+  },
+  "t3reader/icon.png": {
+    "mtime": 1796473415.3008034,
+    "seen": 1796473548.1873837,
+    "ast_hash": "dabfbc45999b042b3ca2bc46c69b6ab1",
     "semantic_hash": ""
   }
 }
