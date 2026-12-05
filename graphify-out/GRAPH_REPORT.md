@@ -1,17 +1,17 @@
 # Graph Report - pb629-dev  (2026-12-05)
 
 ## Corpus Check
-- 33 files · ~21,980 words
+- 33 files · ~22,184 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 7 file(s) not represented in the graph (top: (none) 4, .desktop 3)
 
 ## Summary
-- 328 nodes · 697 edges · 12 communities
+- 329 nodes · 698 edges · 12 communities
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.83)
 - Token cost: 10,908 input · 28,978 output
 
 ## Graph Freshness
-- Built from commit: `6e7d2fc1`
+- Built from commit: `fca467e4`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -111,8 +111,8 @@ Cohesion: 0.80
 Nodes (4): emulator_running(), ensure_stopped(), pause(), sdcard-menu.sh script
 
 ### Community 11 - "t3reader"
-Cohesion: 0.25
-Nodes (7): Build, Emulator note, Install in the emulator, Pair, t3reader, What it does not do yet, What it does now
+Cohesion: 0.22
+Nodes (8): Build, Emulator note, Install in the emulator, Pair, t3reader, Through a public Nginx route, What it does not do yet, What it does now
 
 ## Knowledge Gaps
 - **29 isolated node(s):** `XDG_RUNTIME_DIR`, `pos`, `toknext`, `toksuper`, `JSMN_ERROR_INVAL` (+24 more)
@@ -122,16 +122,16 @@ Nodes (7): Build, Emulator note, Install in the emulator, Pair, t3reader, What i
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Agent guide: pb629-dev` connect `PB629 App Development Docs` to `SD Card Web Manager`, `PB629 Viewer Window`, `Guest Shell Command Runner`, `SD Card Image Script`, `SD Card Menu Script`?**
-  _High betweenness centrality (0.446) - this node is a cross-community bridge._
+  _High betweenness centrality (0.443) - this node is a cross-community bridge._
 - **What connects `XDG_RUNTIME_DIR`, `pos`, `toknext` to the rest of the system?**
   _29 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PB629 App Development Docs` be split into smaller, more focused modules?**
   _Cohesion score 0.05817028027498678 - nodes in this community are weakly interconnected._
 - **Why does `App development guide` connect `PB629 App Development Docs` to `Network Drawing App Core`, `E-Ink Network UI`?**
-  _High betweenness centrality (0.211) - this node is a cross-community bridge._
+  _High betweenness centrality (0.210) - this node is a cross-community bridge._
 - **Should `Network Drawing App Core` be split into smaller, more focused modules?**
   _Cohesion score 0.11711711711711711 - nodes in this community are weakly interconnected._
 - **Why does `PocketBook Verse (PB629) development kit` connect `PB629 App Development Docs` to `Network Drawing App Core`?**
-  _High betweenness centrality (0.152) - this node is a cross-community bridge._
+  _High betweenness centrality (0.151) - this node is a cross-community bridge._
 - **Should `SD Card Web Manager` be split into smaller, more focused modules?**
   _Cohesion score 0.10084033613445378 - nodes in this community are weakly interconnected._
