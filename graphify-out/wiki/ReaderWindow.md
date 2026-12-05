@@ -2,7 +2,7 @@
 
 > God node · 9 connections · `scripts/pb629-viewer.py`
 
-**Community:** [Community 6](Community_6.md)
+**Community:** [Reader Window Input](Reader_Window_Input.md)
 
 ## Connections by Relation
 

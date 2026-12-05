@@ -2,7 +2,7 @@
 
 > God node · 12 connections · `scripts/sdcard-gui.py`
 
-**Community:** [Community 3](Community_3.md)
+**Community:** [PB629 Viewer Window](PB629_Viewer_Window.md)
 
 ## Connections by Relation
 

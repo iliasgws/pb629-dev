@@ -121,56 +121,56 @@
   },
   "AGENTS.md": {
     "mtime": 1796469497.6544206,
-    "seen": 1796469516.954662,
+    "seen": 1796470344.6418943,
     "ast_hash": "3fd9fec37cde66780ac5f68150c40424",
-    "semantic_hash": ""
+    "semantic_hash": "3fd9fec37cde66780ac5f68150c40424"
   },
   "README.md": {
     "mtime": 1796469514.0804067,
-    "seen": 1796469516.9546635,
+    "seen": 1796470344.641896,
     "ast_hash": "848c536123fe534be69bfd0a3876be00",
-    "semantic_hash": ""
+    "semantic_hash": "848c536123fe534be69bfd0a3876be00"
   },
   "docs/README.md": {
     "mtime": 1796469255.8326416,
-    "seen": 1796469516.9546647,
+    "seen": 1796470344.641897,
     "ast_hash": "2e19f0d846fd0ecac4c035582dca28f6",
-    "semantic_hash": ""
+    "semantic_hash": "2e19f0d846fd0ecac4c035582dca28f6"
   },
   "docs/app-development.md": {
     "mtime": 1796469239.6446576,
-    "seen": 1796469516.9546657,
+    "seen": 1796470344.6418977,
     "ast_hash": "d72ec116ba1e996d1695af3a40b86f44",
-    "semantic_hash": ""
+    "semantic_hash": "d72ec116ba1e996d1695af3a40b86f44"
   },
   "docs/emulator.md": {
     "mtime": 1796469219.6596775,
-    "seen": 1796469516.9546666,
+    "seen": 1796470344.6418984,
     "ast_hash": "69ec711449b844eb11d24eeac05b6c0b",
-    "semantic_hash": ""
+    "semantic_hash": "69ec711449b844eb11d24eeac05b6c0b"
   },
   "docs/getting-started.md": {
     "mtime": 1796469219.6596775,
-    "seen": 1796469516.9546673,
+    "seen": 1796470344.6418996,
     "ast_hash": "be9cef63fdab835a8caa5f9ef9d130c8",
-    "semantic_hash": ""
+    "semantic_hash": "be9cef63fdab835a8caa5f9ef9d130c8"
   },
   "docs/hardware.md": {
     "mtime": 1796469239.6446576,
-    "seen": 1796469516.954668,
+    "seen": 1796470344.6419003,
     "ast_hash": "e2449d15b1b5cb34fabe823c70a9c89a",
-    "semantic_hash": ""
+    "semantic_hash": "e2449d15b1b5cb34fabe823c70a9c89a"
   },
   "docs/troubleshooting.md": {
     "mtime": 1796469249.8656476,
-    "seen": 1796469516.9546688,
+    "seen": 1796470344.641901,
     "ast_hash": "f44ed646548b30972f0984d81ba02c11",
-    "semantic_hash": ""
+    "semantic_hash": "f44ed646548b30972f0984d81ba02c11"
   },
   "template/README.md": {
     "mtime": 1796469255.8336415,
-    "seen": 1796469516.9546695,
+    "seen": 1796470344.641902,
     "ast_hash": "90d9e70c022d84bd4d7db1895f7d7f52",
-    "semantic_hash": ""
+    "semantic_hash": "90d9e70c022d84bd4d7db1895f7d7f52"
   }
 }

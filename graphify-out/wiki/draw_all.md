@@ -2,13 +2,13 @@
 
 > God node · 12 connections · `src/main.c`
 
-**Community:** [Community 0](Community_0.md)
+**Community:** [Network Drawing App Core](Network_Drawing_App_Core.md)
 
 ## Connections by Relation
 
 ### calls
-- [main_handler()](main_handler.md) `EXTRACTED`
-- [text_line()](text_line.md) `EXTRACTED`
+- main_handler() `EXTRACTED`
+- text_line() `EXTRACTED`
 - draw_network_area() `EXTRACTED`
 - draw_input_area() `EXTRACTED`
 - section_box() `EXTRACTED`

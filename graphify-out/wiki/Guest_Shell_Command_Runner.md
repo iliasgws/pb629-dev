@@ -1,12 +1,12 @@
-# Community 4
+# Guest Shell Command Runner
 
 > 17 nodes · cohesion 0.20
 
 ## Key Concepts
 
-- **put.py** (9 connections) — `scripts/put.py`
+- **put.py** (10 connections) — `scripts/put.py`
+- **guest.py** (7 connections) — `scripts/guest.py`
 - **main()** (7 connections) — `scripts/put.py`
-- **guest.py** (6 connections) — `scripts/guest.py`
 - **Guest** (6 connections) — `scripts/put.py`
 - **main()** (3 connections) — `scripts/guest.py`
 - **socket** (3 connections)
@@ -24,7 +24,8 @@
 
 ## Relationships
 
-- [Community 3](Community_3.md) (1 shared connections)
+- [PB629 App Development Docs](PB629_App_Development_Docs.md) (2 shared connections)
+- [PB629 Viewer Window](PB629_Viewer_Window.md) (1 shared connections)
 
 ## Source Files
 
@@ -33,8 +34,8 @@
 
 ## Audit Trail
 
-- EXTRACTED: 25 (89%)
-- INFERRED: 3 (11%)
+- EXTRACTED: 27 (90%)
+- INFERRED: 3 (10%)
 - AMBIGUOUS: 0 (0%)
 
 ---

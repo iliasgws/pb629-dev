@@ -1,6 +1,6 @@
-# Community 1
+# JSON Parser Library
 
-> 30 nodes · cohesion 0.15
+> 34 nodes · cohesion 0.12
 
 ## Key Concepts
 
@@ -22,19 +22,18 @@
 - **jsmn_fill_token()** (5 connections) — `src/jsmn.h`
 - **json_int()** (5 connections) — `src/main.c`
 - **jsmn_init()** (4 connections) — `src/jsmn.h`
+- **jsmnerr** (4 connections) — `src/jsmn.h`
 - **min_int()** (4 connections) — `src/main.c`
 - **token_eq()** (4 connections) — `src/main.c`
 - **jsmntype_t** (3 connections) — `src/jsmn.h`
 - **settings_defaults()** (3 connections) — `src/main.c`
 - **pos** (1 connections) — `src/jsmn.h`
 - **toknext** (1 connections) — `src/jsmn.h`
-- **toksuper** (1 connections) — `src/jsmn.h`
-- *... and 5 more nodes in this community*
+- *... and 9 more nodes in this community*
 
 ## Relationships
 
-- [Community 0](Community_0.md) (18 shared connections)
-- [Community 10](Community_10.md) (1 shared connections)
+- [Network Drawing App Core](Network_Drawing_App_Core.md) (18 shared connections)
 
 ## Source Files
 
@@ -43,7 +42,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 80 (95%)
+- EXTRACTED: 83 (95%)
 - INFERRED: 4 (5%)
 - AMBIGUOUS: 0 (0%)
 

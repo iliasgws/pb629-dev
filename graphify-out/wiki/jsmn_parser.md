@@ -2,7 +2,7 @@
 
 > God node · 9 connections · `src/jsmn.h`
 
-**Community:** [Community 1](Community_1.md)
+**Community:** [JSON Parser Library](JSON_Parser_Library.md)
 
 ## Connections by Relation
 

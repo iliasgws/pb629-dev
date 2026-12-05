@@ -37,8 +37,9 @@ There is no unit-test suite. Validate a change with this loop:
 
 ## Orientation: use the graph first
 
-`graphify-out/graph.json` holds 194 code nodes from `src/` and `scripts/`.
-It is syntax-tree data, so it is free to use and exact.
+`graphify-out/graph.json` holds 252 nodes and 496 edges. It covers `src/`,
+`scripts/` and the `docs/` pages. The code part comes from the syntax tree,
+so it is exact. The doc part is semantic, so treat its links as hints.
 
 ```sh
 graphify query "how does a touch event reach a redraw"
@@ -56,6 +57,8 @@ Useful seed queries for this project:
 | How does the network worker run? | `graphify explain "network_worker()"` |
 | What draws the screen? | `graphify explain "draw_all()"` |
 | How do scripts reach the guest? | `graphify explain "guest.py"` |
+| Where is a topic explained in the docs? | `graphify query "panel offset"` |
+| What must not break? | `graphify query "invariants"` |
 
 Rules:
 
@@ -63,9 +66,17 @@ Rules:
 - Do not open all of `src/main.c`. Locate the symbol, then read only that
   line range. The map below gives the ranges.
 - After you change code, run `graphify update .` (AST only, no cost).
-- The graph does not index Markdown. Read the `docs/` pages directly. They
-  are short.
+- After you change docs, refresh the semantic part:
+
+  ```sh
+  OPENAI_API_KEY=... graphify extract . --backend opencode-go
+  ```
+
+  This uses the OpenCode Go endpoint. The provider settings live in
+  `~/.graphify/providers.json`. It costs about 1.5 cents for this corpus.
+  Skip it for a small text edit. The doc links are hints, not facts.
 - If line numbers drift, trust the graph over this file and regenerate it.
+- Read `graphify-out/wiki/index.md` for broad navigation.
 
 ## Source map: src/main.c (806 lines)
 
