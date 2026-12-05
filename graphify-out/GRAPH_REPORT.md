@@ -1,17 +1,17 @@
 # Graph Report - pb629-dev  (2026-12-05)
 
 ## Corpus Check
-- 33 files · ~21,410 words
+- 33 files · ~21,980 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 7 file(s) not represented in the graph (top: (none) 4, .desktop 3)
 
 ## Summary
-- 325 nodes · 681 edges · 12 communities
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.83)
+- 328 nodes · 697 edges · 12 communities
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.83)
 - Token cost: 10,908 input · 28,978 output
 
 ## Graph Freshness
-- Built from commit: `88345771`
+- Built from commit: `6e7d2fc1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -31,15 +31,15 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `Agent guide: pb629-dev` - 28 edges
-2. `App development guide` - 17 edges
-3. `PocketBook Verse (PB629) development kit` - 17 edges
-4. `copy_text()` - 15 edges
+2. `copy_text()` - 18 edges
+3. `App development guide` - 17 edges
+4. `PocketBook Verse (PB629) development kit` - 17 edges
 5. `Troubleshooting (docs)` - 13 edges
 6. `CardWindow` - 12 edges
 7. `draw_all()` - 12 edges
 8. `jsmntok_t` - 12 edges
-9. `handle_touch()` - 10 edges
-10. `json_string()` - 9 edges
+9. `fetch_relay_envs()` - 10 edges
+10. `connect_now()` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `main()` --references--> `InkView native API`  [INFERRED]
@@ -71,16 +71,16 @@ Cohesion: 0.06
 Nodes (53): Agent guide: pb629-dev, src/main.c test app, Allwinner B288 SoC, apps/pb629-test.app, ARM soft-float ABI (-mfloat-abi=softfp), App development guide, Emulator (docs), emu-web.py (web screen server) (+45 more)
 
 ### Community 1 - "Network Drawing App Core"
-Cohesion: 0.14
-Nodes (24): src/jsmn.h JSON parser, best_ip(), draw_actions(), draw_all(), draw_book_icon(), draw_graphics_area(), draw_header(), draw_input_area() (+16 more)
+Cohesion: 0.12
+Nodes (23): src/jsmn.h JSON parser, best_ip(), draw_actions(), draw_all(), draw_book_icon(), draw_graphics_area(), draw_header(), draw_input_area() (+15 more)
 
 ### Community 2 - "SD Card Web Manager"
 Cohesion: 0.10
 Nodes (10): Handler, key(), run(), screen_png(), tap(), card_names(), emulator_running(), Handler (+2 more)
 
 ### Community 3 - "JSON Parser Library"
-Cohesion: 0.13
-Nodes (32): jsmn_alloc_token(), jsmn_fill_token(), jsmn_init(), jsmn_parse(), jsmn_parse_primitive(), jsmn_parse_string(), jsmn_parser, pos (+24 more)
+Cohesion: 0.12
+Nodes (33): jsmn_alloc_token(), jsmn_fill_token(), jsmn_init(), jsmn_parse(), jsmn_parse_primitive(), jsmn_parse_string(), jsmn_parser, pos (+25 more)
 
 ### Community 4 - "E-Ink Network UI"
 Cohesion: 0.09
@@ -95,8 +95,8 @@ Cohesion: 0.20
 Nodes (3): main(), Guest, main()
 
 ### Community 7 - "t3reader/main.c"
-Cohesion: 0.11
-Nodes (38): check_session(), config_defaults(), config_load(), config_save(), connect_now(), copy_text(), decode_percent(), device_poll() (+30 more)
+Cohesion: 0.13
+Nodes (41): check_session(), config_defaults(), config_load(), config_save(), connect_now(), copy_text(), decode_percent(), device_poll() (+33 more)
 
 ### Community 8 - "t3reader/jsmn.h"
 Cohesion: 0.16
@@ -122,16 +122,16 @@ Nodes (7): Build, Emulator note, Install in the emulator, Pair, t3reader, What i
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Agent guide: pb629-dev` connect `PB629 App Development Docs` to `SD Card Web Manager`, `PB629 Viewer Window`, `Guest Shell Command Runner`, `SD Card Image Script`, `SD Card Menu Script`?**
-  _High betweenness centrality (0.449) - this node is a cross-community bridge._
+  _High betweenness centrality (0.446) - this node is a cross-community bridge._
 - **What connects `XDG_RUNTIME_DIR`, `pos`, `toknext` to the rest of the system?**
   _29 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PB629 App Development Docs` be split into smaller, more focused modules?**
   _Cohesion score 0.05817028027498678 - nodes in this community are weakly interconnected._
 - **Why does `App development guide` connect `PB629 App Development Docs` to `Network Drawing App Core`, `E-Ink Network UI`?**
-  _High betweenness centrality (0.213) - this node is a cross-community bridge._
+  _High betweenness centrality (0.211) - this node is a cross-community bridge._
 - **Should `Network Drawing App Core` be split into smaller, more focused modules?**
-  _Cohesion score 0.14015151515151514 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11711711711711711 - nodes in this community are weakly interconnected._
 - **Why does `PocketBook Verse (PB629) development kit` connect `PB629 App Development Docs` to `Network Drawing App Core`?**
-  _High betweenness centrality (0.154) - this node is a cross-community bridge._
+  _High betweenness centrality (0.152) - this node is a cross-community bridge._
 - **Should `SD Card Web Manager` be split into smaller, more focused modules?**
   _Cohesion score 0.10084033613445378 - nodes in this community are weakly interconnected._
