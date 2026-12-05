@@ -22,6 +22,16 @@ The emulator engine, the stock firmware and the official SDK are not in this
 repository. They are large. The scripts expect them in fixed paths. See
 [Requirements](#requirements).
 
+## The T3 Code reader app
+
+The native T3 Code reader app moved to its own repository:
+
+**https://github.com/iliasgws/pb629-t3reader**
+
+It is also registered as the T3 project **PB629 T3 Reader** on this server.
+Use this repository for the emulator, the SDK and the install scripts. Use the
+new repository for the reader app.
+
 ## Requirements
 
 You need a Linux computer with these items:
