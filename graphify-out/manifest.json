@@ -1,0 +1,176 @@
+{
+  "scripts/emu-start.sh": {
+    "mtime": 1796423666.5880377,
+    "seen": 1796469434.4499366,
+    "ast_hash": "31ecebcb637003854e9fad0b5961aca1",
+    "semantic_hash": "31ecebcb637003854e9fad0b5961aca1"
+  },
+  "scripts/emu-stop.sh": {
+    "mtime": 1796422596.0886953,
+    "seen": 1796469434.4499404,
+    "ast_hash": "796b2756345cea2e7ead7aa3f6ae20d2",
+    "semantic_hash": "796b2756345cea2e7ead7aa3f6ae20d2"
+  },
+  "scripts/emu-web-start.sh": {
+    "mtime": 1796428338.2739136,
+    "seen": 1796469434.4499426,
+    "ast_hash": "c030ba62d44644c5bc24e6f74fb2f7b9",
+    "semantic_hash": "c030ba62d44644c5bc24e6f74fb2f7b9"
+  },
+  "scripts/emu-web.py": {
+    "mtime": 1796429465.220624,
+    "seen": 1796469434.4499438,
+    "ast_hash": "ae2d4ef04eef5983a3576f88a5b0c6ef",
+    "semantic_hash": "ae2d4ef04eef5983a3576f88a5b0c6ef"
+  },
+  "scripts/export.sh": {
+    "mtime": 1796419962.391207,
+    "seen": 1796469434.4499445,
+    "ast_hash": "1e56ed6160165626456476f9d3e36778",
+    "semantic_hash": "1e56ed6160165626456476f9d3e36778"
+  },
+  "scripts/guest.py": {
+    "mtime": 1796414814.1856482,
+    "seen": 1796469434.4499454,
+    "ast_hash": "7df371784bce6822b3da903af6fca037",
+    "semantic_hash": "7df371784bce6822b3da903af6fca037"
+  },
+  "scripts/install.sh": {
+    "mtime": 1796415821.3352776,
+    "seen": 1796469434.4499464,
+    "ast_hash": "fd3edcf1f4abb19b4accc88fc6d55add",
+    "semantic_hash": "fd3edcf1f4abb19b4accc88fc6d55add"
+  },
+  "scripts/launch.sh": {
+    "mtime": 1796416572.9492066,
+    "seen": 1796469434.449947,
+    "ast_hash": "0393708b60af36b3423a015167544db1",
+    "semantic_hash": "0393708b60af36b3423a015167544db1"
+  },
+  "scripts/logs.sh": {
+    "mtime": 1796414833.1205652,
+    "seen": 1796469434.4499478,
+    "ast_hash": "e8f2736f37558b6d6795df039d7ced95",
+    "semantic_hash": "e8f2736f37558b6d6795df039d7ced95"
+  },
+  "scripts/pb629-viewer.py": {
+    "mtime": 1796426158.3691726,
+    "seen": 1796469434.4499488,
+    "ast_hash": "a3bd29b937fd6d85337ef6b89ee25723",
+    "semantic_hash": "a3bd29b937fd6d85337ef6b89ee25723"
+  },
+  "scripts/put.py": {
+    "mtime": 1796415813.4152875,
+    "seen": 1796469434.4499497,
+    "ast_hash": "e0df6f069835425aabef1d899dc39636",
+    "semantic_hash": "e0df6f069835425aabef1d899dc39636"
+  },
+  "scripts/qmp.sh": {
+    "mtime": 1796414841.3305302,
+    "seen": 1796469434.4499505,
+    "ast_hash": "322a3229b9060843357403ad338c8525",
+    "semantic_hash": "322a3229b9060843357403ad338c8525"
+  },
+  "scripts/sdcard-gui.py": {
+    "mtime": 1796427171.8873978,
+    "seen": 1796469434.4499512,
+    "ast_hash": "81b768db3549626c74fee3eeb5e9758a",
+    "semantic_hash": "81b768db3549626c74fee3eeb5e9758a"
+  },
+  "scripts/sdcard-menu.sh": {
+    "mtime": 1796423970.1001084,
+    "seen": 1796469434.449952,
+    "ast_hash": "53f7c2d7efe1c9c4667ffb8c32efe899",
+    "semantic_hash": "53f7c2d7efe1c9c4667ffb8c32efe899"
+  },
+  "scripts/sdcard-web.py": {
+    "mtime": 1796427523.5012481,
+    "seen": 1796469434.4499528,
+    "ast_hash": "54fbc0fd728fe5ec83e0d5b201217085",
+    "semantic_hash": "54fbc0fd728fe5ec83e0d5b201217085"
+  },
+  "scripts/sdcard.sh": {
+    "mtime": 1796423957.869839,
+    "seen": 1796469434.4499536,
+    "ast_hash": "bf136b5ee16b04f59c1efab68b94bc90",
+    "semantic_hash": "bf136b5ee16b04f59c1efab68b94bc90"
+  },
+  "scripts/serial.sh": {
+    "mtime": 1796414833.1205652,
+    "seen": 1796469434.449954,
+    "ast_hash": "8b035735d547a009279d06f88feb172c",
+    "semantic_hash": "8b035735d547a009279d06f88feb172c"
+  },
+  "src/jsmn.h": {
+    "mtime": 1796414623.429646,
+    "seen": 1796469434.449955,
+    "ast_hash": "b350927f3b5cf981eb2042c902cc93d7",
+    "semantic_hash": "b350927f3b5cf981eb2042c902cc93d7"
+  },
+  "src/main.c": {
+    "mtime": 1796419628.1786554,
+    "seen": 1796469434.4499557,
+    "ast_hash": "50041e9213dfd7bf99adfdde8e27a45b",
+    "semantic_hash": "50041e9213dfd7bf99adfdde8e27a45b"
+  },
+  "template/main.c": {
+    "mtime": 1796419922.348736,
+    "seen": 1796469434.4499567,
+    "ast_hash": "a811e3094a0d2e6829edf49f3e10d20d",
+    "semantic_hash": "a811e3094a0d2e6829edf49f3e10d20d"
+  },
+  "AGENTS.md": {
+    "mtime": 1796469497.6544206,
+    "seen": 1796469516.954662,
+    "ast_hash": "3fd9fec37cde66780ac5f68150c40424",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796469514.0804067,
+    "seen": 1796469516.9546635,
+    "ast_hash": "848c536123fe534be69bfd0a3876be00",
+    "semantic_hash": ""
+  },
+  "docs/README.md": {
+    "mtime": 1796469255.8326416,
+    "seen": 1796469516.9546647,
+    "ast_hash": "2e19f0d846fd0ecac4c035582dca28f6",
+    "semantic_hash": ""
+  },
+  "docs/app-development.md": {
+    "mtime": 1796469239.6446576,
+    "seen": 1796469516.9546657,
+    "ast_hash": "d72ec116ba1e996d1695af3a40b86f44",
+    "semantic_hash": ""
+  },
+  "docs/emulator.md": {
+    "mtime": 1796469219.6596775,
+    "seen": 1796469516.9546666,
+    "ast_hash": "69ec711449b844eb11d24eeac05b6c0b",
+    "semantic_hash": ""
+  },
+  "docs/getting-started.md": {
+    "mtime": 1796469219.6596775,
+    "seen": 1796469516.9546673,
+    "ast_hash": "be9cef63fdab835a8caa5f9ef9d130c8",
+    "semantic_hash": ""
+  },
+  "docs/hardware.md": {
+    "mtime": 1796469239.6446576,
+    "seen": 1796469516.954668,
+    "ast_hash": "e2449d15b1b5cb34fabe823c70a9c89a",
+    "semantic_hash": ""
+  },
+  "docs/troubleshooting.md": {
+    "mtime": 1796469249.8656476,
+    "seen": 1796469516.9546688,
+    "ast_hash": "f44ed646548b30972f0984d81ba02c11",
+    "semantic_hash": ""
+  },
+  "template/README.md": {
+    "mtime": 1796469255.8336415,
+    "seen": 1796469516.9546695,
+    "ast_hash": "90d9e70c022d84bd4d7db1895f7d7f52",
+    "semantic_hash": ""
+  }
+}

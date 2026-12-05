@@ -86,6 +86,21 @@ the correct ARM ABI, but real touch, suspend, Wi-Fi radio and panel waveform
 behaviour must be tested on the device. Read
 [Troubleshooting](docs/troubleshooting.md) before you rely on the export.
 
+## For agents and contributors
+
+The file [AGENTS.md](AGENTS.md) is the working guide. It has a source map with
+line ranges, change recipes and the rules that must not break.
+
+The repository also holds a code knowledge graph in `graphify-out/`. Query it
+before you search the source:
+
+```sh
+graphify query "how does a touch event reach a redraw"
+graphify explain "settings_save()"
+```
+
+After a code change, refresh the graph with `graphify update .`.
+
 ## License
 
 This project has no license file yet. Treat it as private until one is added.
