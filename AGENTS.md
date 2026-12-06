@@ -184,6 +184,18 @@ Startup order inside `main_handler`:
 - Keep the scripts' `~/pocketbook-dev/...` layout, or change every script and
   the docs together.
 
+## Preview the reader screen
+
+Use the project skill in `.agents/skills/pb629-preview`. Run:
+
+```sh
+./.agents/skills/pb629-preview/scripts/preview.sh
+```
+
+It starts the emulator and the web screen if needed, takes a fresh screen copy,
+and writes a house-style HTML preview in `~/pocketbook-dev/visuals/`. It prints
+the HTML path, the screenshot path and the live address.
+
 ## Where the knowledge lives
 
 | Question | Read |
